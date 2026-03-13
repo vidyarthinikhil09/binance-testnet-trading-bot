@@ -1,0 +1,17 @@
+2026-03-14 00:07:24 | INFO     | orders | Initiating [cyan]BUY[/cyan] [yellow]MARKET[/yellow] order for 0.01 BTCUSDT...
+2026-03-14 00:07:25 | DEBUG    | client | Successfully connected to Binance Futures Testnet.
+2026-03-14 00:07:25 | DEBUG    | client | Sending order request to Binance: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-14 00:07:25 | DEBUG    | client | Raw Order Response: {'orderId': 12793301161, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ85b05b9bbc0bb127178e1c', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1773427044969}
+2026-03-14 00:07:25 | INFO     | orders | [bold green]Order successfully executed![/bold green]
+2026-03-14 00:07:25 | INFO     | cli | Order confirmation displayed to user.
+2026-03-14 00:09:57 | INFO     | orders | Initiating [cyan]BUY[/cyan] [yellow]LIMIT[/yellow] order for 0.01 BTCUSDT...
+2026-03-14 00:09:59 | DEBUG    | client | Successfully connected to Binance Futures Testnet.
+2026-03-14 00:09:59 | DEBUG    | client | Sending order request to Binance: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 30000.0, 'timeInForce': 'GTC'}
+2026-03-14 00:09:59 | DEBUG    | client | Raw Order Response: {'orderId': 12793339550, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ932f7999739d485bef713a', 'price': '30000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1773427199187}
+2026-03-14 00:09:59 | INFO     | orders | [bold green]Order successfully executed![/bold green]
+2026-03-14 00:09:59 | INFO     | cli | Order confirmation displayed to user.
+2026-03-14 00:12:07 | INFO     | orders | Initiating [cyan]SELL[/cyan] [yellow]STOP_MARKET[/yellow] order for 0.01 BTCUSDT...
+2026-03-14 00:12:08 | DEBUG    | client | Successfully connected to Binance Futures Testnet.
+2026-03-14 00:12:08 | DEBUG    | orders | Sending bonus STOP_MARKET order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 25000.0}
+2026-03-14 00:12:09 | INFO     | orders | [bold green]Order successfully executed![/bold green]
+2026-03-14 00:12:09 | INFO     | cli | Order confirmation displayed to user.

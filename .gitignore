@@ -1,0 +1,13 @@
+# Environments
+venv/
+env/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Logs (We will keep the logs folder, but ignore future log files. 
+# Actually, the assignment asks for the log files, so let's allow the specific test logs to be committed!)
